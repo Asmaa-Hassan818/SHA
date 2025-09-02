@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+    <link rel="stylesheet" href="Registration.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="register-container">
+        <div class="welcome-side">
+            <div class="welcome-content">
+                <h2>Start your coding journey</h2>
+                <p>Join our community of developers and access hundreds of courses in web development, data science, mobile apps, and more.</p>
+                <div class="features">
+                    <div class="feature">
+                        <div class="feature-icon">
+                            <i class="fas fa-laptop-code"></i>
+                        </div>
+                        <div>
+                            <h4>Interactive Coding</h4>
+                            <p>Practice directly in browser</p>
+                        </div>
+                    </div>
+                    
+                    <div class="feature">
+                        <div class="feature-icon">
+                            <i class="fas fa-certificate"></i>
+                        </div>
+                        <div>
+                            <h4>Certificates</h4>
+                            <p>Earn recognized credentials</p>
+                        </div>
+                    </div>
+                    
+                    <div class="feature">
+                        <div class="feature-icon">
+                            <i class="fas fa-project-diagram"></i>
+                        </div>
+                        <div>
+                            <h4>Real Projects</h4>
+                            <p>Build portfolio-worthy apps</p>
+                        </div>
+                    </div>
+                    
+                    <div class="feature">
+                        <div class="feature-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <div>
+                            <h4>Community</h4>
+                            <p>Learn with peers worldwide</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="form-side">
+            <div class="register-form">
+                <div class="logo">
+                    <div class="logo-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <div class="logo-text">SHA<span>(Secure Hash Algorithm)</span></div>
+                </div>
+                <h1 class="form-title">Create your account</h1>
+                
+                <form>
+                    <div class="name-fields">
+                        <div class="input-group">
+                            <label for="first-name">First Name</label>
+                            <div class="input-field">
+                                <i class="fas fa-user input-icon"></i>
+                                <input type="text" id="first-name" placeholder="first name" required>
+                            </div>
+                        </div>
+                        
+                        <div class="input-group">
+                            <label for="last-name">Last Name</label>
+                            <div class="input-field">
+                                <i class="fas fa-user input-icon"></i>
+                                <input type="text" id="last-name" placeholder="Last Name" required>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="input-group">
+                        <label for="email">Email Address</label>
+                        <div class="input-field">
+                            <i class="fas fa-envelope input-icon"></i>
+                            <input type="email" id="email" placeholder="user@example.com" required>
+                        </div>
+                    </div>
+                    
+                    <div class="input-group">
+                        <label for="password">Password</label>
+                        <div class="input-field">
+                            <i class="fas fa-lock input-icon"></i>
+                            <input type="password" id="password" placeholder="••••••••" required>
+                        </div>
+                        <!-- <div class="password-strength">
+                            <div class="strength-bar" id="strength-bar"></div>
+                        </div> -->
+                        <div class="password-hint" id="password-hint">
+                            Password must be at least 8 characters long and contain a number
+                        </div>
+                    </div>
+                    
+                    <div class="input-group">
+                        <label for="confirm-password">Confirm Password</label>
+                        <div class="input-field">
+                            <i class="fas fa-lock input-icon"></i>
+                            <input type="password" id="confirm-password" placeholder="••••••••" required>
+                        </div>
+                    </div>
+                    
+                    <div class="user-type">
+                        <label>I am a</label>
+                        <div class="user-options">
+                            <div class="user-option">
+                                <input type="radio" id="student" name="user-type" value="student" checked>
+                                <label for="student">
+                                    <div class="user-icon">
+                                        <i class="fas fa-user-graduate"></i>
+                                    </div>
+                                    <span>Student</span>
+                                </label>
+                            </div>
+                            
+                            
+                            <div class="user-option">
+                                <input type="radio" id="teacher" name="user-type" value="teacher">
+                                <label for="teacher">
+                                    <div class="user-icon">
+                                        <i class="fas fa-chalkboard-teacher"></i>
+                                    </div>
+                                    <span>Teacher</span>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="terms">
+                        <input type="checkbox" id="terms" required>
+                        <label for="terms">I agree to the <a href="#">Terms of Service</a> and <a href="#">Privacy Policy</a></label>
+                    </div>
+                    
+                    <button type="submit" class="register-btn"><a href="../index.html">Create Account</a></button>
+                    
+                    <div class="login-link">
+                        Already have an account? <a href="login.html">Login here</a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

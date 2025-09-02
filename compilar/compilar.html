@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="compilar.css">
+  <title>SHA Online Compiler</title>
+
+</head>
+<body>
+  <div id="editor">
+    <div class="tabs">
+      <div class="tab active" onclick="showTab('html')">HTML</div>
+      <div class="tab" onclick="showTab('css')">CSS</div>
+      <div class="tab" onclick="showTab('js')">JavaScript</div>
+    </div>
+
+    
+    <div id="html" class="editor-area active">
+      <textarea id="html-code" placeholder="Write HTML here..."></textarea>
+    </div>
+    <div id="css" class="editor-area">
+      <textarea id="css-code" placeholder="Write CSS here..."></textarea>
+    </div>
+    <div id="js" class="editor-area">
+      <textarea id="js-code" placeholder="Write JS here..."></textarea>
+    </div>
+
+    <div class="btns">
+      <button onclick="runCode()">Run ▶</button>
+      <button onclick="resetCode()">Reset ⟳</button>
+    </div>
+  </div>
+
+  <div id="output">
+    <iframe id="preview"></iframe>
+  </div>
+
+  <script>
+
+    function showTab(tab) {
+      document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+      document.querySelectorAll('.editor-area').forEach(e => e.classList.remove('active'));
+      document.querySelector(`.tab[onclick="showTab('${tab}')"]`).classList.add('active');
+      document.getElementById(tab).classList.add('active');
+    }
+
+    function runCode() {
+      let html = document.getElementById("html-code").value;
+      let css = "<style>" + document.getElementById("css-code").value + "</style>";
+      let js = "<script>" + document.getElementById("js-code").value + "<\/script>";
+
+      let preview = document.getElementById("preview").contentWindow.document;
+      preview.open();
+      preview.write(html + css + js);
+      preview.close();
+
+      localStorage.setItem("htmlCode", html);
+      localStorage.setItem("cssCode", document.getElementById("css-code").value);
+      localStorage.setItem("jsCode", document.getElementById("js-code").value);
+    }
+
+    function resetCode() {
+      document.getElementById("html-code").value = "";
+      document.getElementById("css-code").value = "";
+      document.getElementById("js-code").value = "";
+      localStorage.clear();
+      document.getElementById("preview").contentWindow.document.open();
+      document.getElementById("preview").contentWindow.document.write("");
+      document.getElementById("preview").contentWindow.document.close();
+    }
+
+  </script>
+</body>
+</html>

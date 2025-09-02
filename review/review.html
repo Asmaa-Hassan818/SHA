@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../nav bar/nav.css">
+    <link rel="stylesheet" href="review.css">
+    <title>Course Review Page</title>
+</head>
+<body>
+     <nav>
+  <div class="siteLogo">
+    <svg class="tag-left" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 56 56">
+      <path d="M 42.1680 43.5625 C 43.3164 43.5625 44.1602 42.7422 44.1602 41.4531 C 44.1602 40.3750 43.5976 39.7656 42.6133 39.2969 L 17.3711 28.0703 L 17.3711 27.8125 L 42.6133 16.6797 C 43.5976 16.2110 44.1602 15.6016 44.1602 14.5235 C 44.1602 13.2813 43.2929 12.4375 42.0742 12.4375 C 41.4648 12.4375 41.0429 12.6016 40.5742 12.8359 L 14.2304 24.9532 C 12.8711 25.5625 11.8398 26.6406 11.8398 28.1172 C 11.8398 29.6172 12.8945 30.6484 14.2304 31.2813 L 40.5742 43.1172 C 41.0664 43.3516 41.5117 43.5625 42.1680 43.5625 Z"/>
+    </svg>
+    <span class="site-name">
+      <span class="dot dot1"></span>
+      <span class="dot dot2"></span>
+      <span class="dot dot3"></span>
+    </span>
+    <svg class="tag-right" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 56 56">
+      <path d="M 13.8320 43.5625 C 14.4883 43.5625 14.9336 43.3516 15.4258 43.1172 L 41.7695 31.2813 C 43.1055 30.6484 44.1602 29.6172 44.1602 28.1172 C 44.1602 26.6406 43.1289 25.5625 41.7461 24.9532 L 15.4258 12.8359 C 14.9570 12.6016 14.5351 12.4375 13.9258 12.4375 C 12.7070 12.4375 11.8398 13.2813 11.8398 14.5235 C 11.8398 15.6016 12.4023 16.2110 13.3867 16.6797 L 38.6055 27.8125 L 38.6055 28.0703 L 13.3867 39.2969 C 12.4023 39.7656 11.8398 40.3750 11.8398 41.4531 C 11.8398 42.7422 12.6836 43.5625 13.8320 43.5625 Z"/>
+    </svg>
+  </div>
+<label class="menu-toggle" id="menuToggle">
+  <span></span>
+  <span></span>
+  <span></span>
+</label>
+
+  <div class="nav-links">
+    <a href="../index.html">Home</a>
+    <a href="../login page/login.html">Log in</a>
+      <a href="../main course page/coursespage.html">Courses </a>
+    <a href="../profile/profile.html">Profile</a>
+    <div class="dropdown">
+      <a href="#">More &#9662;</a>
+      <div class="dropdown-content">
+        <a href="../certificate page/certificates.html">Certificates</a>
+        <a href="../review/review.html">Courses Review</a>
+        <a href="../quiz/quiz.html">Quiz</a>
+      </div>
+    </div>
+  </div>
+</nav>
+  <script src="../nav bar/nav.js"></script>
+    <div class="container">
+        <h1>Course Reviews
+<svg viewBox="0 0 16 16">
+  <path fill="#000000" fill-rule="evenodd"
+   d="M8,0 C8.55228,0 9,0.447715 9,1 L11,1 L11,2 L13,2 C13.5523,2 14,2.44772 14,3 L14,15 C14,15.5523 13.5523,16 13,16 L3,16 C2.44772,16 2,15.5523 2,15 L2,3 C2,2.44772 2.44772,2 3,2 L5,2 L5,1 L7,1 C7,0.447715 7.44772,0 8,0 Z M5,4 L4,4 L4,14 L12,14 L12,4 L11,4 L11,5 L5,5 L5,4 Z M6,10 L10,10 C10.5523,10 11,10.4477 11,11 C11,11.51285 10.613973,11.9355092 10.1166239,11.9932725 L10,12 L6,12 C5.44772,12 5,11.5523 5,11 C5,10.48715 5.38604429,10.0644908 5.88337975,10.0067275 L6,10 Z M10,7 C10.5523,7 11,7.44772 11,8 C11,8.55228 10.5523,9 10,9 L6,9 C5.44772,9 5,8.55228 5,8 C5,7.44772 5.44772,7 6,7 L10,7 Z M8,2 C7.44772,2 7,2.44772 7,3 C7,3.55228 7.44772,4 8,4 C8.55228,4 9,3.55228 9,3 C9,2.44772 8.55228,2 8,2 Z"/>
+</svg>
+        </h1>
+        <form id="review-form" class="ReviewsBox">
+            <div class="rating-container">
+                <div class="rating">
+                    <input type="radio" id="star5" name="rating" value="5"><label for="star5">
+                        <svg class="star outline" viewBox="0 0 24 24" width="35" height="35">
+                            <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                        </svg>
+                        <svg class="star fill" viewBox="0 0 24 24" width="35" height="35">
+                            <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                        </svg>
+                    </label>
+                    <input type="radio" id="star4" name="rating" value="4"><label for="star4">
+                        <svg class="star outline" viewBox="0 0 24 24" width="35" height="35">
+                            <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                        </svg>
+                        <svg class="star fill" viewBox="0 0 24 24" width="35" height="35">
+                            <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                        </svg>
+                    </label>
+                    <input type="radio" id="star3" name="rating" value="3"><label for="star3">
+                        <svg class="star outline" viewBox="0 0 24 24" width="35" height="35">
+                            <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                        </svg>
+                        <svg class="star fill" viewBox="0 0 24 24" width="35" height="35">
+                            <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                        </svg>
+                    </label>
+                    <input type="radio" id="star2" name="rating" value="2"><label for="star2">
+                        <svg class="star outline" viewBox="0 0 24 24" width="35" height="35">
+                            <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                        </svg>
+                        <svg class="star fill" viewBox="0 0 24 24" width="35" height="35">
+                            <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                        </svg>
+                    </label>
+                    <input type="radio" id="star1" name="rating" value="1"><label for="star1">
+                        <svg class="star outline" viewBox="0 0 24 24" width="35" height="35">
+                            <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                        </svg>
+                        <svg class="star fill" viewBox="0 0 24 24" width="35" height="35">
+                            <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                        </svg>
+                    </label>
+                </div>
+                <p id="rating-text" class="rating-label">Select a rating</p>
+            </div>
+            <div class="username">
+                <input required type="text" id="reviewer-name" name="text" autocomplete="off" class="input" placeholder="Your name">
+                <label class="user-label">First Name</label>
+            </div>
+            <div class="Coursename">
+    <label class="user-label">Course Name</label>
+    
+    <select required id="course-name" class="input">
+        <option value="" disabled selected>Select a course</option>
+                    <option value="art">Art</option>
+                    <option value="audio">Audio</option>
+                    <option value="cgi">CGI</option>
+                    <option value="gamedev">Game Development</option>
+                    <option value="physical">Physical</option>
+                    <option value="simulation">Simulation</option>
+                    <option value="xr">XR</option>
+    </select>
+</div>
+
+            <div class="Review">
+                <textarea required id="review-text" name="text" autocomplete="off" class="input" placeholder="Write Your Review"></textarea>
+                <label class="user-label">Review</label>
+            </div>
+            <button type="submit">Submit Review</button>
+        </form>
+        <div id="reviews-list" class="reviews-list"></div>
+
+<div id="reviews-list" class="reviews-list"></div>
+    </div>
+    <script src="review.js" defer></script>
+</body>
+</html>

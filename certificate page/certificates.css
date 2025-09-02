@@ -1,0 +1,313 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f8f9fa;
+    color: #333;
+    line-height: 1.6;
+    margin: 0;
+}
+
+.container {
+    max-width: 75rem; /* 1200px */
+    margin: 0 auto;
+    padding: 1.25rem; /* 20px */
+}
+
+header {
+    text-align: center;
+    margin-top: 4em;
+    margin-bottom: 1.875rem; /* 30px */
+}
+
+header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 0.625rem; /* 10px */
+    color: #2c3e50;
+}
+
+header p {
+    font-size: 1.1rem;
+    color: #7f8c8d;
+}
+
+.certificates-controls {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 1.875rem; /* 30px */
+    flex-wrap: wrap;
+    gap: 1.25rem; /* 20px */
+}
+
+.filter-options {
+    display: flex;
+    gap: 0.9375rem; /* 15px */
+}
+
+.filter-options select {
+    padding: 0.625rem 0.9375rem; /* 10px 15px */
+    border-radius: 0.3125rem; /* 5px */
+    border: 1px solid #ddd;
+    background: white;
+    color: #333;
+    font-family: 'Poppins', sans-serif;
+    cursor: pointer;
+}
+
+.custom-select {
+    position: relative;
+    width: 15.625rem; /* 250px */
+    font-family: 'Poppins', sans-serif;
+    margin: 0.625rem 0; /* 10px */
+}
+
+.select-header {
+    padding: 0.75rem 0.9375rem; /* 12px 15px */
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 0.5rem; /* 8px */
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: all 0.3s;
+    box-shadow: 0 0.125rem 0.3125rem rgba(0,0,0,0.1); /* 2px 5px */
+}
+
+.select-header:hover {
+    border-color: #6e48aa;
+}
+
+.select-header i {
+    transition: transform 0.3s;
+}
+
+.select-options {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 0.5rem; /* 8px */
+    margin-top: 0.3125rem; /* 5px */
+    max-height: 0;
+    overflow: hidden;
+    opacity: 0;
+    transition: all 0.3s;
+    box-shadow: 0 0.3125rem 0.9375rem rgba(0,0,0,0.1); /* 5px 15px */
+    z-index: 100;
+}
+
+.custom-select.active .select-options {
+    max-height: 18.75rem; /* 300px */
+    opacity: 1;
+}
+
+.custom-select.active .select-header i {
+    transform: rotate(180deg);
+}
+
+.option {
+    padding: 0.75rem 0.9375rem; /* 12px 15px */
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 0.625rem; /* 10px */
+    transition: all 0.2s;
+}
+
+.option:hover {
+    background: #f8f9fa;
+    color: #6e48aa;
+}
+
+.option i {
+    width: 1.25rem; /* 20px */
+    text-align: center;
+}
+
+.hidden-select {
+    display: none;
+}
+
+.certificates-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(21.875rem, 1fr)); /* 350px */
+    gap: 1.5625rem; /* 25px */
+    margin-bottom: 2.5rem; /* 40px */
+}
+
+.certificate-card {
+    background: white;
+    border-radius: 0.625rem; /* 10px */
+    overflow: hidden;
+    box-shadow: 0 0.3125rem 0.9375rem rgba(0, 0, 0, 0.05); /* 5px 15px */
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.certificate-card:hover {
+    transform: translateY(-0.3125rem); /* 5px */
+    box-shadow: 0 0.625rem 1.5625rem rgba(0, 0, 0, 0.1); /* 10px 25px */
+}
+
+.certificate-preview img {
+    width: 100%;
+    height: 12.5rem; /* 200px */
+    object-fit: cover;
+    border-bottom: 1px solid #eee;
+}
+
+.certificate-info {
+    padding: 1.25rem; /* 20px */
+}
+
+.certificate-info h3 {
+    font-size: 1.3rem;
+    margin-bottom: 0.9375rem; /* 15px */
+    color: #2c3e50;
+}
+
+.meta {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 1.25rem; /* 20px */
+    color: #7f8c8d;
+    font-size: 0.9rem;
+}
+
+.meta i {
+    margin-right: 0.3125rem; /* 5px */
+}
+
+.buttons {
+    display: flex;
+    gap: 0.625rem; /* 10px */
+}
+
+.view-btn, .download-btn {
+    padding: 0.625rem 0.9375rem; /* 10px 15px */
+    border: none;
+    border-radius: 0.3125rem; /* 5px */
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: background 0.3s;
+    flex: 1;
+}
+
+.view-btn {
+    background: #f1f2f6;
+    color: #2c3e50;
+}
+
+.view-btn:hover {
+    background: #dfe4ea;
+}
+
+.download-btn {
+    background: #497F8E;
+    color: white;
+}
+
+.download-btn:hover {
+    background: #6199a7;
+}
+
+.pages {
+    display: flex;
+    justify-content: center;
+    gap: 0.625rem; /* 10px */
+    margin-top: 1.875rem; /* 30px */
+}
+
+.page-btn, .next-btn {
+    padding: 0.5rem 0.9375rem; /* 8px 15px */
+    border: 1px solid #ddd;
+    background: white;
+    border-radius: 0.3125rem; /* 5px */
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.page-btn:hover, .next-btn:hover {
+    background: #f1f2f6;
+}
+
+.page-btn.active {
+    background: #3498db;
+    color: white;
+    border-color: #3498db;
+}
+
+.next-btn {
+    display: flex;
+    align-items: center;
+    gap: 0.3125rem; /* 5px */
+}
+
+.course-icon {
+    position: absolute;
+    top: 0.625rem; /* 10px */
+    right: 0.625rem; /* 10px */
+    background: rgba(255, 255, 255, 0.9);
+    width: 2.5rem; /* 40px */
+    height: 2.5rem; /* 40px */
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.25rem; /* 20px */
+    color: #333;
+    box-shadow: 0 0.125rem 0.3125rem rgba(0,0,0,0.2); /* 2px 5px */
+}
+
+.certificate-preview {
+    position: relative;
+}
+
+.certificate-info h3 i {
+    margin-right: 0.5rem; /* 8px */
+    color: #6e48aa;
+}
+
+.buttons button i {
+    margin-right: 0.3125rem; /* 5px */
+}
+
+/* Responsive Design */
+@media (max-width: 48rem) { /* 768px */
+    .certificates-grid {
+        grid-template-columns: repeat(auto-fill, minmax(18.75rem, 1fr)); /* 300px */
+    }
+    
+    .certificates-controls {
+        flex-direction: column;
+    }
+    
+    .filter-options {
+        flex-wrap: wrap;
+    }
+}
+
+@media (max-width: 30rem) { /* 480px */
+    header h1 {
+        font-size: 2rem;
+    }
+    
+    .certificate-card {
+        margin-bottom: 1.25rem; /* 20px */
+    }
+    
+    .buttons {
+        flex-direction: column;
+    }
+    
+    .view-btn, .download-btn {
+        width: 100%;
+    }
+}

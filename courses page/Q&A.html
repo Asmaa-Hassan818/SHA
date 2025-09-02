@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Programming Q&A</title>
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <link rel="stylesheet" href="Q&A.css">
+    <link rel="stylesheet" href="../nav bar/nav.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+</head>
+<body>
+      <nav>
+  <div class="siteLogo">
+    <svg class="tag-left" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 56 56">
+      <path d="M 42.1680 43.5625 C 43.3164 43.5625 44.1602 42.7422 44.1602 41.4531 C 44.1602 40.3750 43.5976 39.7656 42.6133 39.2969 L 17.3711 28.0703 L 17.3711 27.8125 L 42.6133 16.6797 C 43.5976 16.2110 44.1602 15.6016 44.1602 14.5235 C 44.1602 13.2813 43.2929 12.4375 42.0742 12.4375 C 41.4648 12.4375 41.0429 12.6016 40.5742 12.8359 L 14.2304 24.9532 C 12.8711 25.5625 11.8398 26.6406 11.8398 28.1172 C 11.8398 29.6172 12.8945 30.6484 14.2304 31.2813 L 40.5742 43.1172 C 41.0664 43.3516 41.5117 43.5625 42.1680 43.5625 Z"/>
+    </svg>
+    <span class="site-name">
+      <span class="dot dot1"></span>
+      <span class="dot dot2"></span>
+      <span class="dot dot3"></span>
+    </span>
+    <svg class="tag-right" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 56 56">
+      <path d="M 13.8320 43.5625 C 14.4883 43.5625 14.9336 43.3516 15.4258 43.1172 L 41.7695 31.2813 C 43.1055 30.6484 44.1602 29.6172 44.1602 28.1172 C 44.1602 26.6406 43.1289 25.5625 41.7461 24.9532 L 15.4258 12.8359 C 14.9570 12.6016 14.5351 12.4375 13.9258 12.4375 C 12.7070 12.4375 11.8398 13.2813 11.8398 14.5235 C 11.8398 15.6016 12.4023 16.2110 13.3867 16.6797 L 38.6055 27.8125 L 38.6055 28.0703 L 13.3867 39.2969 C 12.4023 39.7656 11.8398 40.3750 11.8398 41.4531 C 11.8398 42.7422 12.6836 43.5625 13.8320 43.5625 Z"/>
+    </svg>
+  </div>
+<label class="menu-toggle" id="menuToggle">
+  <span></span>
+  <span></span>
+  <span></span>
+</label>
+
+  <div class="nav-links">
+    <a href="../index.html">Home</a>
+    <a href="../login page/login.html">Log in</a>
+      <a href="../main course page/coursespage.html">Courses </a>
+    <a href="../profile/profile.html">Profile</a>
+    <div class="dropdown">
+      <a href="#">More &#9662;</a>
+      <div class="dropdown-content">
+        <a href="../certificate page/certificates.html">Certificates</a>
+        <a href="../review/review.html">Courses Review</a>
+        <a href="../quiz/quiz.html">Quiz</a>
+      </div>
+    </div>
+  </div>
+</nav>
+<!-- ---------------------------------------------------------------------------- --> 
+    <main class="container">
+        <div class="qa-header">
+            <h1>Programming Q&A</h1>
+            <p>Get help with your coding problems, share your knowledge, and connect with other developers</p>
+        </div>
+        <div class="ask-question">
+            <h2>Ask a Question</h2>
+            <form id="question-form">
+                <div class="form-group">
+                    <input type="text" id="question-title" name="question-title" required placeholder="Enter your question title">
+                </div>
+                <div class="form-group">
+                    <textarea id="question-description" name="question-description" required placeholder="Describe your question in detail" minlength="10"></textarea>
+                </div>
+                <div class="form-group">
+                    <textarea id="question-code" name="question-code" placeholder="Paste your code here (optional)"></textarea>
+                </div>
+                <div class="form-group">
+                    <select id="question-tags" name="question-tags" multiple required>
+                        <option value="JavaScript">JavaScript</option>
+                        <option value="Python">Python</option>
+                        <option value="Java">Java</option>
+                        <option value="Interactive Installations">Interactive Installations</option>
+                        <option value="Audio Programming">Audio Programming</option>
+                        <option value="HTML/CSS">HTML/CSS</option>
+                        <option value="XR Development">XR Development</option>
+                    </select>
+                </div>
+                <button type="submit" class="submit-btn">Post Question</button>
+            </form>
+        </div>
+        <div class="categories">
+            <div class="category active" data-category="All">All</div>
+            <div class="category" data-category="Interactive Installations">Interactive Installations</div>
+            <div class="category" data-category="Python">Python</div>
+            <div class="category" data-category="Java">Java</div>
+            <div class="category" data-category="Audio Programming">Audio Programming</div>
+            <div class="category" data-category="HTML/CSS">HTML/CSS</div>
+            <div class="category" data-category="XR Development">XR Development</div>
+        </div>
+        <div class="questions-container">
+            <div class="question" data-tags="JavaScript,Error Handling">
+                <div class="question-header">
+                    <a href="#" class="question-title">How to fix 'Cannot read property of undefined' in JavaScript?</a>
+                    <div class="question_i">
+                        <span><i class="fas fa-eye"></i> 245</span>
+                        <span><i class="fas fa-comment"></i> 8 answers</span>
+                        <span><i class="fas fa-clock"></i> 2 hours ago</span>
+                    </div>
+                </div>
+                <p>I'm getting this error when trying to access a property of an object that might be undefined. What's the best way to handle this situation in modern JavaScript?</p>
+                <pre><code class="language-javascript">
+// Example code causing the error
+let obj;
+console.log(obj.property); // Error: Cannot read property 'property' of undefined
+                </code></pre>
+                <div class="question-tags">
+                    <div class="tag">JavaScript</div>
+                    <div class="tag">Error Handling</div>
+                </div>
+                <div class="question-footer">
+                    <div class="question-actions">
+                        <button class="like-btn" data-likes="15"><i class="fas fa-thumbs-up"></i> <span>15</span></button>
+                        <button class="dislike-btn" data-dislikes="2"><i class="fas fa-thumbs-down"></i> <span>2</span></button>
+                        <button class="bookmark-btn"><i class="fas fa-bookmark"></i> Save</button>
+                        <button class="share-btn"><i class="fas fa-share"></i> Share</button>
+                    </div>
+                    <div class="question-user">
+                        <div class="user-avatar">JS</div>
+                        <div class="user-name">John Smith</div>
+                    </div>
+                </div>
+            </div>
+            <div class="question" data-tags="Python,Data Structures">
+                <div class="question-header">
+                    <a href="#" class="question-title">What's the difference between Python lists and tuples?</a>
+                    <div class="question_i">
+                        <span><i class="fas fa-eye"></i> 189</span>
+                        <span><i class="fas fa-comment"></i> 5 answers</span>
+                        <span><i class="fas fa-clock"></i> 5 hours ago</span>
+                    </div>
+                </div>
+                <p>I'm learning Python and confused about when to use lists versus tuples. Can someone explain the key differences and use cases for each?</p>
+                <pre><code class="language-python">
+# List example
+my_list = [1, 2, 3]
+my_list.append(4)
+
+# Tuple example
+my_tuple = (1, 2, 3)
+# my_tuple.append(4) # This will raise an error
+                </code></pre>
+                <div class="question-tags">
+                    <div class="tag">Python</div>
+                    <div class="tag">Data Structures</div>
+                </div>
+                <div class="question-footer">
+                    <div class="question-actions">
+                        <button class="like-btn" data-likes="8"><i class="fas fa-thumbs-up"></i> <span>8</span></button>
+                        <button class="dislike-btn" data-dislikes="0"><i class="fas fa-thumbs-down"></i> <span>0</span></button>
+                        <button class="bookmark-btn"><i class="fas fa-bookmark"></i> Save</button>
+                        <button class="share-btn"><i class="fas fa-share"></i> Share</button>
+                    </div>
+                    <div class="question-user">
+                        <div class="user-avatar">PD</div>
+                        <div class="user-name">Priya Das</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <script src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+    <script src="../nav bar/nav.js" defer></script>
+    <script src="Q&A.js" defer></script>
+</body>
+</html>

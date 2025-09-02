@@ -1,0 +1,161 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f0f4f8;
+}
+
+.part-1 h1{
+  font-size: 3.125rem; /* 50px */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color :#497F8E;
+  justify-content: center;
+  display: flex;
+  margin-top: 5rem; /* 80px */
+  margin-bottom: 5.3125rem; /* 85px */
+}
+
+.card {
+  height: 25rem; /* 400px */
+  width: 50%;
+  position: relative;
+  transition: all 0.4s cubic-bezier(0.645, 0.045, 0.355, 1);
+  border-radius: 1rem; /* 16px */
+  box-shadow: 0 0 1.25rem 0.5rem #d0d0d0; /* 20px 8px */
+  overflow: hidden;
+}
+
+.card-image {
+  height: 100%;
+  width: 100%;
+  position: absolute;
+  transition: all 1s cubic-bezier(0.645, 0.045, 0.355, 1);
+  background-image: url("/Images/Background.jpeg");
+} 
+
+.card-description {
+  width:100%;
+  display: flex;
+  position: absolute;
+  gap: 0.5em; /* .5em already relative */
+  flex-direction: column;
+  background-color: #f5f5f5;
+  color: #212121;
+  height: 70%;
+  bottom: 0;
+  border-radius: 1rem; /* 16px */
+  transition: all 1s cubic-bezier(0.645, 0.045, 0.355, 1);
+  padding: 1rem; /* already in rem */
+}
+
+.text-title {
+  font-size: 1.3rem;
+  font-weight: 700;
+}
+
+.text-body {
+  font-size: 1rem;
+  line-height: 130%;
+}
+
+.card:hover .card-description {
+  transform: translateY(100%);
+}
+
+.Our-story{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15.625rem; /* 250px */
+  padding-left:1.25rem; /* 20px */
+  padding-right: 1.25rem; /* 20px */
+}
+
+.our-mi {
+   padding: 5rem 5%; /* 80px */
+   text-align: center;
+}
+
+.our-mi h1 {
+   font-size: 2.5rem;
+   color: #1c2151;
+   margin-bottom: 3.75rem; /* 60px */
+   position: relative;
+}
+
+.our-mi h1::after {
+   content: "";
+   position: absolute;
+   width: 5rem; /* 80px */
+   height: 0.25rem; /* 4px */
+   background: linear-gradient(to right, #6f5b5b, #1c2151);
+   bottom: -0.9375rem; /* 15px */
+   left: 50%;
+   transform: translateX(-50%);
+   border-radius: 0.125rem; /* 2px */
+}
+
+.benefits-container {
+   display: grid;
+   grid-template-columns: repeat(auto-fit, minmax(15.625rem, 1fr)); /* 250px */
+   gap: 1.875rem; /* 30px */
+   max-width: 75rem; /* 1200px */
+   margin: 0 auto;
+}
+
+.benefit-card {
+   background: white;
+   padding: 1.875rem 1.5625rem; /* 30px 25px */
+   border-radius: 1rem; /* 16px */
+   box-shadow: 0 0.625rem 1.875rem rgba(0,0,0,0.05); /* 10px 30px */
+   transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.benefit-card:hover {
+   transform: translateY(-0.625rem); /* 10px */
+   box-shadow: 0 0.9375rem 2.1875rem rgba(0,0,0,0.1); /* 15px 35px */
+}
+
+.benefit-icon {
+   width: 4.375rem; /* 70px */
+   height: 4.375rem; /* 70px */
+   margin: 0 auto 1.25rem; /* 20px */
+   background: linear-gradient(135deg, #63D7CF 0%, #497F8E 100%);
+   border-radius: 50%;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+}
+
+.benefit-icon svg {
+   width: 1.875rem; /* 30px */
+   height: 1.875rem; /* 30px */
+   stroke: white;
+   stroke-width: 2;
+}
+
+.benefit-card h3 {
+   color: #1c2151;
+   font-size: 1.3rem;
+   margin-bottom: 0.9375rem; /* 15px */
+}
+
+.benefit-card p {
+   color: #555;
+   line-height: 1.6;
+   font-size: 0.95rem;
+}
+
+@media (max-width: 48rem) { /* 768px */
+   .benefits-container {
+      grid-template-columns: 1fr;
+      max-width: 31.25rem; /* 500px */
+     }
+   .Our-story{
+      flex-direction: column;
+      align-items: center;
+      gap: 1.25rem; /* 20px */
+   }
+   .our-mi h1 {
+      font-size: 2rem;
+   }
+}
